@@ -1,0 +1,5 @@
+const caixaPrincipal = document.querySelector(".caixa-princ")
+const caixaPerguntas = document.querySelector(".perguntas")
+const caixaAlternativas = document.querySelector(".alternativa")
+const caixaResultado = document.querySelector(".resultado")
+const TextoResultado = document.querySelector(".resultado")

@@ -1,0 +1,8 @@
+.caixa-princ{
+    background-color: pink;
+    color: rgb(0, 102, 255);
+    font-size: 30px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
